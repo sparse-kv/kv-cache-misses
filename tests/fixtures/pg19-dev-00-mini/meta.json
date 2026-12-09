@@ -1,0 +1,47 @@
+{
+  "request_id": "pg19-dev-00-mini",
+  "prompt_len": 100064,
+  "page_size": 16,
+  "num_layers": 2,
+  "num_kv_heads": 4,
+  "head_dim": 128,
+  "workload": "pg19",
+  "split": "validation",
+  "source": "http://www.gutenberg.org/ebooks/24360",
+  "title": "The Life of Napoleon Bonaparte Vol. I by William Milligan Sloane",
+  "passage_tokens": "100000",
+  "prompt_tokens": "100064",
+  "decode_steps": 32,
+  "prompt_sha256": "9910ff02b497f8f79747cb6c1df97d980e623918ef4442e2051eafa45a581ea5",
+  "model": "qwen3-30b-a3b",
+  "hf_id": "Qwen/Qwen3-30B-A3B-Thinking-2507",
+  "model_revision": "144afc2f379b542fdd4e85a1fcd5e1f79112d95d",
+  "dataset_revision": "d2f3c93e25bc848bd62bec2aa27a6bec14f4faf4",
+  "dtype": "bfloat16",
+  "budget": 2048,
+  "decoding": "quest",
+  "prefill_chunk": 4096,
+  "numerics": {
+    "allow_tf32": false,
+    "float32_matmul_precision": "highest"
+  },
+  "environment": {
+    "torch": "2.15.0+cu132",
+    "transformers": "5.24.1",
+    "cuda": "13.2",
+    "sdpa_backends": [
+      "EFFICIENT_ATTENTION"
+    ],
+    "gpus": [
+      "NVIDIA H200"
+    ]
+  },
+  "fixture": {
+    "request_id": "pg19-dev-00",
+    "layers": [
+      0,
+      24
+    ],
+    "steps": 32
+  }
+}

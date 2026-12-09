@@ -1,0 +1,70 @@
+request_id,workload,split,source,title,passage_tokens,prompt_tokens,decode_steps,prompt_sha256
+pg19-dev-00,pg19,validation,http://www.gutenberg.org/ebooks/24360,The Life of Napoleon Bonaparte Vol. I by William Milligan Sloane,100000,100064,1024,9910ff02b497f8f79747cb6c1df97d980e623918ef4442e2051eafa45a581ea5
+pg19-dev-01,pg19,validation,http://www.gutenberg.org/ebooks/2383,Canterbury Tales and Other Poems by Geoffrey Chaucer,100000,100064,1024,5768ae0fc885c70fe888de12b1d6c077752bafec99394741a84fd8e5a14ef852
+pg19-dev-02,pg19,validation,http://www.gutenberg.org/ebooks/11155,The Atlantic Monthly Vol. 7 No. 42 April 1861 by Various,100000,100064,1024,c251aedd67eff04eb92b9a3f109ce6b62f17fb9b57a197ef1bd2e41314223849
+pg19-dev-03,pg19,validation,http://www.gutenberg.org/ebooks/29981,The Truth About Woman by C. Gasquoine Hartley,100000,100064,1024,a5c0ab5fe0b25e5bbda2e225be989655e8aadec63e198b31f2f274ab283ec4ff
+pg19-dev-04,pg19,validation,http://www.gutenberg.org/ebooks/25066,Blackwood's Edinburgh Magazine Vol. 56 No. 348 October 1844,100000,100064,1024,45a8736edde922b10de046b8048d3ecb0fe9060d88732b42a2a4316efbf31ad0
+pg19-dev-05,pg19,validation,http://www.gutenberg.org/ebooks/42067,The Golden Bough Third Edition Vol. 7 of 12 by James George Frazer,100000,100064,1024,602f3addfe830eddef6f31544bf34ff692401c950e29a140f28284aa9f206909
+pg19-dev-06,pg19,validation,http://www.gutenberg.org/ebooks/8545,Amiel's Journal by Henri Frederic Amiel,100000,100064,1024,522b3256f97ef6aa7dbba338824612292b06e63f177f72b4f3b59d994c799331
+pg19-dev-07,pg19,validation,http://www.gutenberg.org/ebooks/55658,The Horse In History by Basil Tozer,100000,100064,1024,d60e5eff7ddec711990940fdea038cd39a6a3b923b2f47f8d43c64ef64847da6
+pg19-dev-08,pg19,validation,http://www.gutenberg.org/ebooks/58093,Round the Sofa Vol. 2 by Elizabeth C. Gaskell,100000,100064,1024,8ce1d5373e26ddf42c69847baae9b1e4d6f6879847662b93e33b85a8382df329
+pg19-dev-09,pg19,validation,http://www.gutenberg.org/ebooks/38214,Letters of Lord Acton by Lord Acton,100000,100064,1024,26fb286e3539255670388f696ea31589b5d49e7b2fd413287ab0b1ee5f9a5cd5
+pg19-test-00,pg19,test,http://www.gutenberg.org/ebooks/55339,The Lawton Girl by Harold Frederic,100000,100064,1024,f4771c5ed13f556ea1d2c287c72384c23b229e4a79a5d6f9d0acdbe7c3d3e5f4
+pg19-test-01,pg19,test,http://www.gutenberg.org/ebooks/27454,In Her Own Right by John Reed Scott,100000,100064,1024,3d7ef5a7ad0caca7944132c0b20c1662328f17a3930aeeb4a073d981343265d6
+pg19-test-02,pg19,test,http://www.gutenberg.org/ebooks/3608,The Ragged Trousered Philanthropists by Robert Tressell,100000,100064,1024,e899842e216f0f39d84bea2ed7eac2a927113548a8760c803fb70f9bbbf134d2
+pg19-test-03,pg19,test,http://www.gutenberg.org/ebooks/42655,The Civil War Through the Camera by Henry William Elson,100000,100064,1024,a24416938ff5f10ba8a3306df52627e025482ffa81b651e4dccf3f2ac7607c43
+pg19-test-04,pg19,test,http://www.gutenberg.org/ebooks/33426,Reminiscences of the Great Mutiny 1857-59 by William Forbes-Mitchell,100000,100064,1024,804917b89e2692834fc0c30f6ab91ab31b995f189060cb160326c61fcb5b7310
+pg19-test-05,pg19,test,http://www.gutenberg.org/ebooks/26183,Laurence Sterne in Germany by Harvey Waterman Thayer,100000,100064,1024,c2b1d1dfdbf5a6e9935c4fbddafe0127b4043e149f5000e52eeed8c7d0fa5d1f
+pg19-test-06,pg19,test,http://www.gutenberg.org/ebooks/9931,K by Mary Roberts Rinehart,100000,100064,1024,15d4528eba65b040580878656451489eda383a033a1aa64a315e798ac7abb526
+pg19-test-07,pg19,test,http://www.gutenberg.org/ebooks/7987,The Fair Maid of Perth by Sir Walter Scott,100000,100064,1024,b7de3954b772ec3bf82e7b433f95b7f36a799a56db6339de0960709be45f2751
+pg19-test-08,pg19,test,http://www.gutenberg.org/ebooks/30312,Carmen Ariza by Charles Francis Stocking,100000,100064,1024,bd8ffbf6fc6c94bbfe5286a78c5a6fda6738b5212ef7d80b7dd4e42e36f9d0e2
+pg19-test-09,pg19,test,http://www.gutenberg.org/ebooks/55871,A History of Architecture in all Countries Volume 1 3rd ed.,100000,100064,1024,ac106d8fb35da47e5d9a1eb3640ccba48a8e4afdbe9cd979cda86ad11e024ad1
+pg19-test-10,pg19,test,http://www.gutenberg.org/ebooks/6941,Old Mortality Complete by Sir Walter Scott,100000,100064,1024,ceb0f21852cc34ba18247490d48e03b4e606142e79196cb5e74b23e829a0c693
+pg19-test-11,pg19,test,http://www.gutenberg.org/ebooks/26493,The Life of Gordon Volume II by Demetrius Charles Boulger,100000,100064,1024,da84ffb299c44fcf1a9ec9bc6fbff991d013ca89c1ad5a3884c7d6370c505010
+pg19-test-12,pg19,test,http://www.gutenberg.org/ebooks/5962,Oh Money! Money! by Eleanor Hodgman Porter,100000,100064,1024,3b4e801a12c2c42dabc7d6914234f2dda3d6a05858690cabde075c4d6a97b721
+pg19-test-13,pg19,test,http://www.gutenberg.org/ebooks/3247,The Patrol of the Sun Dance Trail by Ralph Connor,100000,100064,1024,50d93cd770cc71e4d025246a1c3393293b98adf92055a252b401f2a5d39ef2c2
+pg19-test-14,pg19,test,http://www.gutenberg.org/ebooks/22424,Frank Merriwell Down South by Burt L. Standish,100000,100064,1024,6820e44b9675ea2df5423b895a2457647c5f523f675523463ca8616c7a16b786
+pg19-test-15,pg19,test,http://www.gutenberg.org/ebooks/46915,A Treatise on Painting by Leonardo Da Vinci,100000,100064,1024,46b60a4122153a4dfdb4b1193b10436207416a18dadd76dc601bbf90b39ed29a
+pg19-test-16,pg19,test,http://www.gutenberg.org/ebooks/3754,The Wonders Of Instinct by J. H. Fabre,100000,100064,1024,17ff537e10e8f7f057620358665dc5b0a5054d75eef07e87a0469810b9e0452c
+pg19-test-17,pg19,test,http://www.gutenberg.org/ebooks/5396,The Crisis Complete by Winston Churchill,100000,100064,1024,5ea09aa7f62a0d5064f9b830f25a97474aefabb8fef5cc58a851fdde5de9928d
+pg19-test-18,pg19,test,http://www.gutenberg.org/ebooks/37702,The Life Of Thomas Paine Vol. II. (of II) by Moncure Daniel Conway,100000,100064,1024,6b91a9d4903af95dd1ddb5dedd0f3ed48c2fd07496c7ea12013fe5016f932e19
+pg19-test-19,pg19,test,http://www.gutenberg.org/ebooks/30754,The Stones of Venice Volume I (of 3) by John Ruskin,100000,100064,1024,248e108202565e22653fb2226ece48302a6d720cd9e2d008660d69a31a2310ad
+longbench-00,longbench,sanity,66ec3644821e116aacb1c312,Code Repository Understanding,0,93977,1024,4c8456788d52ac312474da024e0f91c3322d36ef1e9d50a16e769882bfdad483
+longbench-01,longbench,sanity,6719c1febb02136c067d44db,Long-dialogue History Understanding,0,117341,1024,d591b9321d4ed11c2daa8905c50790f3e0780fb024f026a950ba69bbbef712b0
+longbench-02,longbench,sanity,6725db01bb02136c067d847f,Long In-context Learning,0,91368,1024,260171c85b68766a46c016c4118e4025ebf4661bf409c590f66504231c2891dc
+lb2-code-00,longbench_v2,multidomain,66f530ce821e116aacb32f09,,,47781,1024,b04896a09e2a9af129c79d47e0cd1c34e81ea7695108d49d35887d827bc6cba1
+lb2-code-01,longbench_v2,multidomain,66fa7c81bb02136c067c6e09,,,75697,1024,773e451b7c8eed0f2f8780abffc908dd16b11f206843c676cc9d4343d0f1fe9d
+lb2-code-02,longbench_v2,multidomain,66f39ac5821e116aacb2da81,,,94638,1024,c0471660bade4b719e4169f4eb01a51275e339a5cddee1b19b5f47fc95f4bd49
+lb2-code-03,longbench_v2,multidomain,66f3cb88821e116aacb2eeb9,,,98167,1024,5dabe78cb856c4879cff695b45a2e48e4b5f79f2bb3387b77ccd708b1eeb916f
+lb2-code-04,longbench_v2,multidomain,66f3c219821e116aacb2eb4e,,,116387,1024,8dc23012ad6a608edf0e2f4545c7539940b64978a927f703b9ff043bdebab0c4
+lb2-licl-00,longbench_v2,multidomain,66f118e1821e116aacb26b79,,,60942,1024,246aad7f98bcd83c1271859bb45538aaadabbfd2a04cc01b577c9e26f65439b4
+lb2-licl-01,longbench_v2,multidomain,66f56630821e116aacb3392b,,,68230,1024,79c7ba68730124478d7ca7ecd49b78332e56f1a50b9b222e74eb42947fbac8ec
+lb2-licl-02,longbench_v2,multidomain,66ed23ce821e116aacb1ee84,,,119453,1024,8061983886f1f6a384f7e3f94fc4588d0faf9c0149380c6f8eb4e0b050b70491
+lb2-licl-03,longbench_v2,multidomain,66f4f87b821e116aacb31d62,,,127669,1024,e0fa61f1c3b147365463ad8eed94f9fe4fd517c14956f985ff970678315a3654
+lb2-licl-04,longbench_v2,multidomain,66efd10f821e116aacb2437c,,,143397,1024,6e4f2dd96fe92d6b419162a697bd5d2e6766fddf2c5335aa17e3b03320dd4b20
+lb2-sdat-00,longbench_v2,multidomain,6703a0ecbb02136c067cd11b,,,75849,1024,47e7319c912428f4702a4f75f4da6e685a8fbc60beb5474ea5cf0201fc8c57ec
+lb2-sdat-01,longbench_v2,multidomain,672494e5bb02136c067d7697,,,143804,1024,546d0de35a2f7e8544185129a8096f53262b5686c94a00cfb8aaf0eff495b48f
+lb2-sdat-02,longbench_v2,multidomain,67285e1dbb02136c067d901b,,,144467,1024,35c37ad23f9f9dda9080f2e50c0496ff82ff29339c3f082facb53a046f214076
+lb2-sdat-03,longbench_v2,multidomain,66f95e11bb02136c067c5370,,,146609,1024,e4dd90e61587cc8cdcebb86ff9e0d32fc4d1ebde2169470bd4258afe5c9ba085
+lb2-sdat-04,longbench_v2,multidomain,67286036bb02136c067d9092,,,153429,1024,53e916cb69414df97345eb5c77b2fec20a7bf7294b9dfd9cca3fecb1f1eb9d1c
+lb2-dial-00,longbench_v2,multidomain,671b2b57bb02136c067d508b,,,41905,1024,a38494902a50600acde31d067a00b04631b540ff1c58a6d652aa0474976591c1
+lb2-dial-01,longbench_v2,multidomain,671b530dbb02136c067d5454,,,117145,1024,3da72cdfe7074dde29b8a6681ec3bee57957983bc2a9ae2f23f132b352a6ec75
+lb2-dial-02,longbench_v2,multidomain,67191791bb02136c067d406c,,,118801,1024,a706e81e86211c2856003170cfdb746bd52d73ea460ec37b98689e2924f5d540
+lb2-dial-03,longbench_v2,multidomain,6718a43fbb02136c067d3ca8,,,120136,1024,69649e7d9c8662556ac788dde4a9ad8bda4fc005ab2989466c6a50235a68f508
+lb2-dial-04,longbench_v2,multidomain,6719185cbb02136c067d40ab,,,120902,1024,a2b9054308d92550e11a097242846196e84d1067a411e9317f161cf83ec8cd38
+lb2-mdoc-00,longbench_v2,multidomain,66f3e473821e116aacb2fa73,,,45692,1024,48ae09c7fadabc01df1262406b13fdb65e80a8819b8d1498bf3842d0c313089c
+lb2-mdoc-01,longbench_v2,multidomain,66fab090bb02136c067c74e7,,,52611,1024,958c5db66c36bf681ad48acf70f46eb78973b9bdf2b5189b76c8fe9793416ec9
+lb2-mdoc-02,longbench_v2,multidomain,66f3de02821e116aacb2f73b,,,61169,1024,5b626af82ea6f95b0d18b287d10e8188838a4373097a436bc1d3ee22dfd00cfd
+lb2-mdoc-03,longbench_v2,multidomain,66ed4274821e116aacb1f8f1,,,111985,1024,b3571d9c13b3b396b25503a94c05de5bf104f92ab6d8c25e146e29085bfd5aec
+lb2-mdoc-04,longbench_v2,multidomain,6704e10fbb02136c067ce1a0,,,135930,1024,3588b3628bdfcef1e238a3aede06b0eebfac9c8346d34d3f2776208bb2e3a7f6
+lb2-sdoc-00,longbench_v2,multidomain,66ec332a821e116aacb1c042,,,55051,1024,b38f0d52ffcdc44a82c1cd51afa728d10e17dc12e547d1f9ac7256fc82f51195
+lb2-sdoc-01,longbench_v2,multidomain,670fb813bb02136c067d2bec,,,75368,1024,b3a7ee9ee03e69930da3dea991a696127a426e96f0c28f4d3937321dfa632b7c
+lb2-sdoc-02,longbench_v2,multidomain,670fb882bb02136c067d2c1d,,,99526,1024,b490bc36342e68c0f906b4832259ad93d8ef3a9af89dbadc11a9f20efeb0d2e3
+lb2-sdoc-03,longbench_v2,multidomain,6703bed0bb02136c067cd381,,,118350,1024,fe6301c2f6748d10497d0e43f0873d238ac93a8b9a145f2a5e77d36ee1e96cc0
+lb2-sdoc-04,longbench_v2,multidomain,6723a0a7bb02136c067d7040,,,141416,1024,891f495fe62163fc0358b90a5ac44d817bf48a682d09bced0e182f0368744aea
+ruler-niah-64k,ruler_synth,multidomain,mk_niah_seed1001,,,64794,1024,55212968f499781a219fae39e1b09c02983cec851124612c2bdc790cb293029a
+ruler-niah-96k,ruler_synth,multidomain,mk_niah_seed1002,,,95116,1024,8010f8ac56837f45900a747c929a6a782b6f82dd0518dfe114003bb6b5f77a98
+ruler-vt-64k,ruler_synth,multidomain,var_track_seed1003,,,64189,1024,cdc070cf23e784922405fb85982cf6549bba1a76fe39d86c17734eeafe8f5d9b
+ruler-vt-96k,ruler_synth,multidomain,var_track_seed1004,,,94931,1024,b9592d82790943e9d49401e98db6548bcf21292cb6ef128ded5da7405187f61b
+ruler-cwe-64k,ruler_synth,multidomain,cwe_agg_seed1005,,,67858,1024,3e1e50d746b51ef392863d70f904458d814b95ceb61ec1a259c04331a2ee602a
+ruler-cwe-96k,ruler_synth,multidomain,cwe_agg_seed1006,,,98764,1024,76d801dc2f33ca2fda5e2a7e52ce477e7857149593fb1bcb4e22ebd3eb441ee8
