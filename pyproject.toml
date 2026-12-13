@@ -1,0 +1,72 @@
+[project]
+name = "kvmiss"
+version = "0.1.0"
+description = "KV-cache misses under sparse attention: trace collection, cache replays and figures (MIT 6.5940 project)"
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [
+    { name = "Maggie Sui" },
+    { name = "Luran Wang" },
+    { name = "Ilai Shraga" },
+    { name = "Marc Franquesa Monés" },
+    { name = "Daniel Freudenberger" },
+]
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    "kvpool",
+    "matplotlib>=3.11",
+    "numba>=0.68",
+    "numpy>=2.2",
+    "polars>=1.30",
+    "scikit-learn>=1.7",
+]
+
+[project.optional-dependencies]
+# Trace collection and the full-model runs (`./reproduce.sh --gpu`). On Linux the PyPI torch
+# wheel bundles CUDA.
+gpu = [
+    "accelerate>=1.10",
+    "huggingface-hub>=1.0",
+    "safetensors>=0.5",
+    "torch>=2.8",
+    "transformers==5.24.1",
+]
+
+[project.scripts]
+kvmiss = "kvmiss.cli:main"
+
+[dependency-groups]
+dev = ["pytest>=8.4", "ruff>=0.12"]
+# CPU-only torch: the tiny-model tests, the full tier's dev-book model comparison and
+# `kvmiss prompts --verify`; never installed together with the `gpu` extra.
+model-cpu = ["torch>=2.8", "transformers==5.24.1"]
+
+[build-system]
+requires = ["uv_build>=0.8,<0.13"]
+build-backend = "uv_build"
+
+[tool.uv]
+conflicts = [[{ extra = "gpu" }, { group = "model-cpu" }]]
+
+[tool.uv.sources]
+kvpool = { git = "https://github.com/marcfranquesa/kvpool", tag = "v0.1.1" }
+torch = [{ index = "pytorch-cpu", group = "model-cpu", marker = "sys_platform == 'linux'" }]
+
+[[tool.uv.index]]
+name = "pytorch-cpu"
+url = "https://download.pytorch.org/whl/cpu"
+explicit = true
+
+[tool.ruff]
+line-length = 100
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B", "NPY"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+markers = [
+    "pool: replays through the shared KV pool (deselect with -m 'not pool')",
+    "model: needs torch and transformers (the model-cpu group or the gpu extra)",
+]
